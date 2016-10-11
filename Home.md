@@ -1,6 +1,6 @@
 Welcome to the NorthRESTAPI wiki!
 
-Technologie:
+## Technologie:
 1. Java
 2. ORM: Hibernate
 3. Baza danych: PostgreSQL (na przykładzie bazy Northwind)
