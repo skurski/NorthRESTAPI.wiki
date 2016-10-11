@@ -1,9 +1,9 @@
 * Instalacja bazy PostgreSQL na Linuxie (Ubuntu 16.04):
-sudo apt-get update
-sudo apt-get install postgresql postgresql-contrib
+`sudo apt-get update`
+`sudo apt-get install postgresql postgresql-contrib`
 
 * Logowanie na domyślne konto postgres:
-sudo -i -u postgres
+`sudo -i -u postgres`
 
 * Dostęp do linii poleceń:
 psql
