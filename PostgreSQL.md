@@ -6,7 +6,7 @@
     `sudo -i -u postgres`
 
 * Dostęp do linii poleceń:
-psql
+    psql
 
 * Tworzenie użytkownika:
 createuser -P -s -e admin
